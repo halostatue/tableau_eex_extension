@@ -1,12 +1,13 @@
 .ez
+/.config/styles/config/grammars
 /.elixir_ls/
 /.fetch/
 /_build/
 /cover/
 /deps/
 /doc/
+/priv/plts/
 /tmp/
-tableau_eex_extension-*.tar
+enviable-*.tar
 erl_crash.dump
 /priv/plts/
-!test/fixtures/*

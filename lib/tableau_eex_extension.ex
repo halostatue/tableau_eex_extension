@@ -75,6 +75,7 @@ defmodule TableauEexExtension do
     {:ok, token}
   end
 
+  # sobelow_skip ["Traversal.FileModule"]
   defp render_output(path, token, config) do
     content = render_template(path, token)
     output_path = build_output_path(path, config.dir, token.site.config.out_dir)
@@ -86,6 +87,7 @@ defmodule TableauEexExtension do
     File.write!(output_path, content)
   end
 
+  # sobelow_skip ["Traversal.FileModule", "RCE.EEx"]
   defp render_template(path, token) do
     path
     |> File.read!()
